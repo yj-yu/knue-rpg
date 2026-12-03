@@ -126,6 +126,46 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "office",
+   "t": [
+    "본부와 행정 건물 3곳",
+    "3 admin buildings"
+   ],
+   "kind": "admin",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "qsci",
+   "t": [
+    "자연과학 건물 4곳",
+    "4 natural science buildings"
+   ],
+   "rx": "자연과학|과학관|생명|화학|물리",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "qarts",
+   "t": [
+    "예술, 체육 건물 4곳",
+    "4 arts and sports buildings"
+   ],
+   "rx": "예술|음악|미술|디자인|체육관",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "qedu",
+   "t": [
+    "사범, 교육 건물 5곳",
+    "5 education buildings"
+   ],
+   "rx": "사범|교육",
+   "goal": 5,
+   "xp": 125
   }
  ],
  "testBuilding": "대학본부"
