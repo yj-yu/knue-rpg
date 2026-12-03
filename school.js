@@ -213,3 +213,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
     ["edu", "종합교육관", "General Education Building", "종합교육관", null, 3.5],
     ["grad", "대학원관", "Graduate Schools", "대학원관", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["올갱이국", "River snail soup", "🍲", 1.13, 180], ["청주식 삼겹살 덮밥", "Cheongju pork belly bowl", "🥓", 1.15, 140]];
