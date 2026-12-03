@@ -1,0 +1,56 @@
+{
+ "school": "한국교원대학교",
+ "school_en": "Korea National University of Education",
+ "name": "한국교원대학교 청주캠퍼스",
+ "name_en": "Korea National University of Education, Cheongju campus",
+ "origin": [
+  127.358,
+  36.6098
+ ],
+ "bbox": [
+  127.349,
+  36.601,
+  127.3675,
+  36.6185
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 230620326,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|학사|BTL|dormitory|다락관|청람관|사랑관|신뢰관|퇴계관|율곡관|인내관|사임당관|지혜관|관리동|아파트"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|강당|문화관|스포츠|gym|연주홀"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin|공관"
+  ],
+  [
+   "lab",
+   "연구|실험|센터|온실|institute|lab|관측소|박물관|유아교육원"
+  ]
+ ],
+ "overrides": {},
+ "overrides_osm": {
+  "468709737": {
+   "n": "황새생태연구원",
+   "en": "Stork Ecology Research Institute",
+   "k": "lab"
+  }
+ }
+}

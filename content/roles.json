@@ -1,0 +1,316 @@
+{
+ "note": "교원대 명소와 역할. 건물 이름은 campus.json(OSM) 이름. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "청람대로가 시작되는 문. 여기서부터 캠퍼스 여행이 시작된다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "Where Cheongnam-daero begins. The campus trip starts here."
+   },
+   "c": [
+    -345,
+    332
+   ]
+  },
+  {
+   "id": "garden",
+   "n": "청람원",
+   "r": 28,
+   "d": "대학원관 앞 정원. 나무 사이 벤치에서 수업 자료를 다시 훑어보는 사람이 많다.",
+   "en": {
+    "n": "Cheongnam Garden",
+    "d": "The garden by the Graduate Schools building. People reread class notes on the benches here."
+   },
+   "c": [
+    16,
+    -47
+   ],
+   "area": "청람원"
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "r": 40,
+   "d": "생활관 옆 운동장. 체육대회 날이면 학과 깃발이 줄지어 선다.",
+   "en": {
+    "n": "Main Field",
+    "d": "The field next to the dorms. On sports day, department flags line up here."
+   },
+   "c": [
+    244,
+    -258
+   ],
+   "area": "대운동장"
+  },
+  {
+   "id": "park",
+   "n": "잔디광장",
+   "r": 30,
+   "d": "강의동 사이 넓은 잔디밭. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "en": {
+    "n": "The Lawn",
+    "d": "A wide lawn between the lecture halls. A good place for a short lie-down after lunch."
+   },
+   "c": [
+    161,
+    -8
+   ],
+   "area": "잔디광장"
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 교원대 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the KNUE campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. Today you try walking without a map app."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at the Administration Building (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "b": "도서관(미래관)",
+     "t": "도서관에서 열람증 만들기(E)",
+     "say": "교과서 코너가 따로 있다. 초등 국어 교과서를 펼쳐 보니 어릴 때 배운 단원이 그대로다.",
+     "en": {
+      "t": "Get a library card (E)",
+      "say": "There is a whole textbook corner. An elementary reader still has the unit you learned as a kid."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "잔디광장에서 동기 만나기",
+     "say": "처음 보는 얼굴인데 같은 교과교육 수업을 듣는다. 이름을 주고받는다.",
+     "en": {
+      "t": "Meet classmates on the lawn",
+      "say": "New faces, same teaching methods class. You trade names."
+     }
+    },
+    {
+     "b": "청람관",
+     "t": "생활관에 짐 풀기(E)",
+     "say": "룸메이트는 같은 과 동기. 둘 다 꿈이 선생님이라 금방 말이 통한다.",
+     "en": {
+      "t": "Unpack at the dorm (E)",
+      "say": "Your roommate is in your department. You both want to teach, so you hit it off fast."
+     }
+    }
+   ]
+  },
+  {
+   "id": "practicum",
+   "icon": "🧑‍🏫",
+   "n": "예비 교사",
+   "d": "교육 실습 주간. 첫 수업 시연을 앞두고 있다.",
+   "color": "#2a7f62",
+   "xp": 180,
+   "en": {
+    "n": "Student Teacher",
+    "d": "Teaching practicum week. Your first demo lesson is coming up."
+   },
+   "steps": [
+    {
+     "b": "도서관(호연관)",
+     "t": "도서관에서 수업 지도안 다듬기(E)",
+     "say": "지도안 한 장에 도입, 전개, 정리. 발문 하나를 고치는 데 한 시간이 걸린다.",
+     "en": {
+      "t": "Polish your lesson plan at the library (E)",
+      "say": "Intro, activity, wrap-up on one page. Rewording one question takes an hour."
+     }
+    },
+    {
+     "spot": "garden",
+     "t": "청람원에서 시연 연습하기",
+     "say": "나무를 학생 삼아 판서 순서를 소리 내 연습한다. 지나가던 선배가 엄지를 들어 준다.",
+     "en": {
+      "t": "Rehearse in Cheongnam Garden",
+      "say": "You rehearse to the trees as your class. A senior walking by gives a thumbs up."
+     }
+    },
+    {
+     "b": "교육박물관",
+     "t": "교육박물관에서 옛 교실 보기(E)",
+     "say": "나무 책상과 풍금이 놓인 옛 교실. 칠판 앞에 선 선생님들의 시간도 이렇게 이어져 왔다.",
+     "en": {
+      "t": "See the old classroom at the Education Museum (E)",
+      "say": "Wooden desks and a pump organ. Teachers have stood at blackboards like this for a long time."
+     }
+    },
+    {
+     "b": "부설고등학교 본관",
+     "t": "부설고에서 참관 수업 듣기(E)",
+     "say": "교실 뒤에 서서 담당 선생님 수업을 본다. 학생 이름을 부르는 타이밍까지 공책에 적는다.",
+     "en": {
+      "t": "Observe a class at the affiliated high school (E)",
+      "say": "You stand at the back and watch. You even note when the teacher calls on students by name."
+     }
+    },
+    {
+     "b": "종합교육관",
+     "t": "종합교육관에서 수업 시연(E)",
+     "say": "떨리는 손으로 분필을 잡았다. 끝나고 받은 피드백은 '목소리가 좋다' 한 줄과 고칠 점 다섯 줄.",
+     "en": {
+      "t": "Teach the demo lesson at the General Education Building (E)",
+      "say": "Chalk in a shaky hand. The feedback: one line saying your voice carries, five lines of fixes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "방학 계절제 대학원. 낮에는 수업, 밤에는 과제.",
+   "color": "#5b3f8c",
+   "xp": 160,
+   "en": {
+    "n": "Grad Student",
+    "d": "Summer graduate session. Classes by day, assignments by night."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "방학이라 캠퍼스가 조용할 줄 알았는데, 계절제 수업을 들으러 온 사람들로 오히려 붐빈다.",
+     "en": {
+      "t": "Come in through the main gate",
+      "say": "You expected a quiet break. Instead the summer session has the campus busy."
+     }
+    },
+    {
+     "b": "대학원관",
+     "t": "대학원관에서 세미나(E)",
+     "say": "발표 자료 마지막 장에 '질문 받겠습니다'. 질문이 일곱 개 나왔다.",
+     "en": {
+      "t": "Seminar at the Graduate Schools building (E)",
+      "say": "The last slide says questions welcome. Seven questions come."
+     }
+    },
+    {
+     "b": "복지관",
+     "t": "복지관에서 늦은 저녁(E)",
+     "say": "식판 들고 앉으니 옆자리도 같은 수업 듣는 사람이다. 과제 이야기로 저녁이 끝난다.",
+     "en": {
+      "t": "Late dinner at Bokji Hall (E)",
+      "say": "The person next to you is in the same class. Dinner turns into homework talk."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "잔디광장에서 머리 식히기",
+     "say": "바람을 쐬니 막혔던 논문 목차가 한 줄 정리된다.",
+     "en": {
+      "t": "Clear your head on the lawn",
+      "say": "Some fresh air, and one line of your thesis outline falls into place."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event prep meeting at the Administration Building (E)",
+      "say": "Seating, signs, even a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the signs at the Main Gate",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "b": "교원문화관",
+     "t": "교원문화관 무대 점검(E)",
+     "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Check the stage at Teachers' Culture Hall (E)",
+      "say": "Mic check, one, two. The event ended without a hitch. Making it hitch-free was the real job."
+     }
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "👟",
+   "n": "저녁 산책객",
+   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#c0562b",
+   "xp": 140,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A neighbor who loops the campus every evening."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "퇴근길에 운동화를 갈아 신고 청람대로를 따라 걷는다.",
+     "en": {
+      "t": "Enter through the main gate",
+      "say": "After work you switch to sneakers and walk along Cheongnam-daero."
+     }
+    },
+    {
+     "spot": "garden",
+     "t": "청람원 한 바퀴",
+     "say": "가로등 불빛이 나뭇잎 사이로 흔들린다.",
+     "en": {
+      "t": "One lap of Cheongnam Garden",
+      "say": "Streetlight flickers through the leaves."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장에서 마무리 걷기",
+     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
+     "en": {
+      "t": "Finish with a walk at the main field",
+      "say": "The sun sets over the track. Another ten thousand steps."
+     }
+    }
+   ]
+  }
+ ]
+}
