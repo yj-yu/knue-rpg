@@ -9,3 +9,5 @@
 | 황새 복원 연구 | 동양일보 등 보도 https://dhnews.co.kr/news/view/179511771768545 |
 | 부설고, 부설유치원, 종합교육연수원, 교육박물관 | OpenStreetMap 건물 이름 |
 | 건물, 길, 지형 | OpenStreetMap(캠퍼스 경계 way 230620326), 고도 AWS Terrarium |
+| 1985년 첫 입학 520명, 청람대로 약 900m와 느티나무길, 청람황새공원과 청람천문대, 교육박물관 1987년 개관과 2010년 재개관, 미래관 2018년 10월, 기숙사 비용 국비, 2006년 UI 'Teacher of Teachers' | 한국어 위키백과 「한국교원대학교」 https://ko.wikipedia.org/wiki/한국교원대학교 |
+| 신입생 2년 무상 기숙사 의무, 교훈 사랑, 신뢰, 인내 | 한국민족문화대백과사전 「한국교원대학교」 https://encykorea.aks.ac.kr/Article/E0061070 |
