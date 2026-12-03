@@ -1,0 +1,29 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "청람대로를 끝에서 끝까지 걸으면 생각보다 길어요. 수업 사이에 뛰면 숨이 차요.", "en": "Walking Cheongnam-daero end to end takes longer than you'd think. Running it between classes leaves me out of breath."},
+  {"t": "로터리에서 느티나무길로 꺾으면 여름엔 그늘이 끝없이 이어져요.", "en": "Turn from the rotary onto the zelkova road and in summer the shade just keeps going."},
+  {"t": "청출어람이 교훈 같은 거라서, 언젠가 제 학생이 저보다 잘하면 좋겠어요.", "en": "Our school word comes from the proverb about blue outshining indigo. I hope my own students outdo me someday."},
+  {"t": "1, 2학년은 기숙사에 사니까 동기들이랑 거의 가족처럼 지내요.", "en": "First and second years all live in the dorms, so my classmates feel almost like family."},
+  {"t": "방학에 오면 연수 오신 선생님들이 더 많아서, 제가 손님 같아요.", "en": "Come during break and there are more visiting teachers than students. I feel like the guest."},
+  {"t": "실습 나가기 전날 밤에는 수업 지도안을 세 번은 고쳐요.", "en": "The night before student teaching, I rewrite my lesson plan at least three times."},
+  {"t": "잔디광장에서 청람축전 하는 날은 공연 소리가 기숙사까지 들려요.", "en": "On Cheongnam Festival day the music from the lawn plaza carries all the way to the dorms."},
+  {"t": "10월 대동제는 동아리들이 꾸려서 분위기가 또 달라요.", "en": "The October festival is run by the clubs, so it has a different feel."},
+  {"t": "남쪽 숲 쪽 천문대, 맑은 밤에 가 보면 별이 꽤 많이 보여요.", "en": "Try the observatory in the south woods on a clear night. You can see a lot of stars."},
+  {"t": "캠퍼스가 넓어서 자전거 하나 있으면 생활이 달라져요.", "en": "The campus is huge. Having a bike changes everything."},
+  {"t": "서쪽으로 조금 가면 미호강이에요. 해 질 때 둑길 산책이 좋아요.", "en": "A little west is the Miho River. The levee walk at sunset is lovely."},
+  {"t": "황새 보러 왔다는 분들을 종종 만나요. 저도 처음엔 그게 신기했어요.", "en": "I often meet people who came just to see the storks. I was amazed at first too."},
+  {"t": "임용 시험 공부하는 선배들 보면 저도 모르게 조용히 걷게 돼요.", "en": "When I pass seniors studying for the teacher exam, I find myself walking quietly."},
+  {"t": "Teacher of Teachers라는 말, 처음엔 거창했는데 요즘은 좀 와닿아요.", "en": "'Teacher of Teachers' sounded grand at first. Lately it's starting to sink in."},
+  {"t": "청주 시내 나가려면 버스 시간표부터 확인하는 게 습관이 됐어요.", "en": "Checking the bus schedule before heading into Cheongju has become a habit."}
+ ],
+ "near": [
+  {"rx": "미래관|호연관", "t": "미래관은 2018년에 새로 열어서 의자가 아직 푹신해요.", "en": "Miraegwan library opened in 2018, so the chairs are still comfy."},
+  {"rx": "교육박물관", "t": "교육박물관 옛 교실 책상 보면 부모님 학교 다닐 때 얘기가 생각나요.", "en": "The old desks in the Education Museum remind me of my parents' school stories."},
+  {"rx": "황새", "t": "저 연구원에서 황새를 다시 늘리는 연구를 오래 해 왔대요. 날개 펼친 거 보면 커서 놀라요.", "en": "That institute has spent years helping storks come back. When one spreads its wings, the size surprises you."},
+  {"rx": "종합교육연수원", "t": "연수원 쪽은 방학 때 더 붐벼요. 현직 선생님들이 공부하러 오시거든요.", "en": "The training institute gets busier in break. Working teachers come here to study."},
+  {"rx": "부설고등학교|부설유치원", "t": "부설 학교가 캠퍼스 안에 있어서 실제 수업을 가까이서 볼 수 있어요.", "en": "The affiliated schools are right on campus, so we can watch real classes up close."},
+  {"rx": "학생회관", "t": "학생회관에서 밥 먹고 나면 다들 잔디광장으로 흩어져요.", "en": "After lunch at the Student Center, everyone drifts off to the lawn plaza."},
+  {"rx": "체육관", "t": "체육 교육과 친구들은 체육관에서 거의 살아요. 지나가면 공 소리가 늘 나요.", "en": "My physical education friends practically live in the gym. You always hear balls bouncing."}
+ ]
+}
