@@ -25,3 +25,9 @@
 | 황새가 날개가 길어 전신주에서 감전 위험(2016년 야생 방사 중단 보도) | 서울신문 2016-10-05 https://m.go.seoul.co.kr/news/2016/10/05/20161005500115 |
 | 마스코트 청라미(촛불 모자, ㄱ과 ㅇ 뿔, 개교 40주년) | https://www.knue.ac.kr/pr/selectBbsNttView.do?key=1416&bbsNo=43&nttNo=72654 |
 | 생활관 이름(사랑관, 신뢰관, 인내관, 퇴계관, 율곡관, 사임당관, 지혜관), 황새마트, 청람원, 잔디광장 자리 | OpenStreetMap(campus.json) |
+
+### 예술 수업 이야기 길 (2026-12-04)
+
+- 실제 건물 이름은 [공식 캠퍼스 맵](https://www.knue.ac.kr/www/contents.do?key=446)과 `campus.json`을 대조했다.
+- 음악 이론, 실기와 합주는 [음악교육과 소개](https://www.knue.ac.kr/www/contents.do?key=768), 소묘, 판화와 디자인은 [미술교육과 소개](https://www.knue.ac.kr/www/contents.do?key=769)를 참고했다.
+- `arts-lesson`의 수업 준비, 발표, NPC와 그림 카드는 실제 행사나 수업이 아닌 창작 게임 콘텐츠다. 실제 사람이나 학생 정보를 사용하지 않았다. 모든 활동은 건물 바깥의 기존 탐험 시스템을 사용한다.

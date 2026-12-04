@@ -120,6 +120,80 @@
     }
    ],
    "en": {"n": "The Way to the Storks", "intro": "Since the 1990s, this school has studied how to bring back the Oriental stork, a resident bird that had vanished from Korea. Walk past the garden and lawn to the storks in the south woods."}
+  },
+  {
+   "id": "arts-lesson",
+   "icon": "🎨",
+   "n": "세상에 하나뿐인 예술 수업",
+   "intro": "창작 퀘스트: 예비 교사가 다음 수업에 쓸 작은 예술 활동을 준비한다. 음악과 미술을 연결해 누구나 참여할 수 있는 수업을 만들어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^음악관$"
+     },
+     "n": "음악관",
+     "t": "음악교육과에서는 이론과 실기, 합주 등을 배운다. 오늘의 가상 수업 준비: 악기를 잘 다루지 않아도 손뼉이나 책상 두드리기로 함께 할 수 있는 네 박자 리듬을 구상한다.",
+     "en": {
+      "n": "Music Hall",
+      "t": "Music education combines theory, practice and ensemble work. For this fictional lesson, plan a four-beat rhythm everyone can join by clapping or tapping a desk, even without an instrument."
+     }
+    },
+    {
+     "at": {
+      "near": "^미술관$"
+     },
+     "n": "미술관",
+     "t": "미술교육과에서는 소묘, 판화, 디자인 등 다양한 표현을 익힌다. 리듬을 네 칸의 그림으로 옮겨 보자. 색을 구별하기 어려운 친구도 읽을 수 있게 모양과 무늬를 더한다.",
+     "en": {
+      "n": "Art Hall",
+      "t": "Art education includes drawing, printmaking, design and other forms of expression. Turn the rhythm into four picture cards, using shapes and patterns so people who have difficulty distinguishing colors can read them too."
+     }
+    },
+    {
+     "at": {
+      "near": "^도서관\\(미래관\\)$"
+     },
+     "n": "미래도서관",
+     "t": "수업 안내문을 완성한다. 듣기, 보기, 손짓 중 편한 방법으로 참여하고 쉬어도 된다는 문장을 넣는다. 예술에 정답 하나만 있는 것은 아니다.",
+     "en": {
+      "n": "Mirae Library",
+      "t": "Finish the lesson instructions: join by listening, looking or gesturing, whichever is comfortable, and take a break if needed. Art has more than one right answer."
+     }
+    },
+    {
+     "at": {
+      "near": "^교원문화관$"
+     },
+     "n": "교원문화관",
+     "t": "가상의 수업 나눔 자리에서 발표한다. 친구마다 다른 리듬 그림이 하나의 작품이 됐다. 완성보다 함께 참여하는 과정이 중요했던 오늘의 수업이다.",
+     "en": {
+      "n": "Teachers' Culture Hall",
+      "t": "Present at an imaginary lesson-sharing event. Each friend's different rhythm picture becomes part of a shared artwork. Today, taking part together mattered more than a perfect result."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "누구나 함께하는 예술 수업에 가장 알맞은 방법은?",
+    "o": [
+     "같은 색을 정확히 맞혀야 참여할 수 있다.",
+     "소리, 모양, 손짓 등 여러 참여 방법을 마련한다.",
+     "악기를 잘 다루는 사람만 발표한다."
+    ],
+    "a": 1,
+    "en": {
+     "q": "Which approach makes an arts lesson welcoming to everyone?",
+     "o": [
+      "Only join if you identify the exact colors.",
+      "Offer several ways to join, such as sound, shapes and gestures.",
+      "Only skilled instrumentalists may present."
+     ]
+    }
+   },
+   "en": {
+    "n": "A One-of-a-Kind Arts Lesson",
+    "intro": "Fictional quest: help a student teacher prepare an arts activity. Connect music and visual art to create a lesson everyone can join."
+   }
   }
  ],
  "finds": [
@@ -133,7 +207,20 @@
   {"id": "dormkey", "icon": "🔑", "n": "사랑관 방 열쇠", "d": "신입생 두 해를 함께하는 기숙사 열쇠. 비용은 나라가 냈다.", "at": {"near": "^사랑관$"}, "en": {"n": "Sarang Hall key", "d": "The dorm key for your two freshman years. The state paid the rent."}},
   {"id": "zelkova", "icon": "🍃", "n": "느티나무 잎", "d": "청람대로와 만나는 느티나무길에서 떨어진 잎. 여름 그늘을 책임진다.", "at": {"near": "^대학원관$"}, "en": {"n": "Zelkova leaf", "d": "A leaf from the Zelkova Road that meets Cheongnam-daero. Keeper of summer shade."}},
   {"id": "festival", "icon": "🎶", "n": "청람축전 공연표", "d": "잔디광장 무대 앞자리 표. 공연 소리는 기숙사까지 공짜로 간다.", "at": {"area": "^잔디광장$"}, "en": {"n": "Cheongnam Festival ticket", "d": "A front row ticket for the lawn stage. The music reaches the dorms for free."}},
-  {"id": "badge", "icon": "📛", "n": "Teacher of Teachers 배지", "d": "방학 연수 온 선생님 가방에서 떨어진 듯한 배지.", "at": {"near": "^종합교육연수원 교원연수관$"}, "en": {"n": "Teacher of Teachers pin", "d": "A pin that seems to have fallen from a visiting teacher's bag during break."}}
+  {"id": "badge", "icon": "📛", "n": "Teacher of Teachers 배지", "d": "방학 연수 온 선생님 가방에서 떨어진 듯한 배지.", "at": {"near": "^종합교육연수원 교원연수관$"}, "en": {"n": "Teacher of Teachers pin", "d": "A pin that seems to have fallen from a visiting teacher's bag during break."}},
+  {
+   "id": "rhythm-cards",
+   "icon": "🃏",
+   "n": "네 박자 그림 카드",
+   "d": "창작 수업에서 만든 네 칸의 리듬 그림. 소리뿐 아니라 모양으로도 박자를 전한다.",
+   "at": {
+    "near": "^교원문화관$"
+   },
+   "en": {
+    "n": "Four-beat picture cards",
+    "d": "Four rhythm pictures made for the fictional lesson. They communicate beats through shapes as well as sound."
+   }
+  }
  ],
  "folks": [
   {
@@ -263,6 +350,30 @@
      "Since 2006 the school's slogan has been Teacher of Teachers.",
      "The first freshman class in 1985 had 520 students. I bet some of them come here for training like me now.",
      "Oh, a badge must have fallen out of my bag. If you find it, keep it as a souvenir."
+    ]
+   }
+  },
+  {
+   "id": "arts-lesson-guide",
+   "icon": "🎵",
+   "n": "예술 수업 준비생",
+   "role": "음악과 미술을 엮는 수업을 준비하는 가상의 예비 교사",
+   "at": {
+    "near": "^음악관$"
+   },
+   "trail": "arts-lesson",
+   "lines": [
+    "악기 없이도 음악 수업을 할 수 있을까요? 손뼉 네 번이면 이미 시작이죠.",
+    "그 박자를 그림으로 바꿔서 누구나 자기 방식으로 표현하도록 해 보고 싶어요.",
+    "음악관에서 출발해서 미술관과 미래도서관을 거쳐 교원문화관까지, 같이 수업안을 완성해 볼래요?"
+   ],
+   "en": {
+    "n": "Arts lesson planner",
+    "role": "A fictional student teacher planning a lesson that connects music and visual art",
+    "lines": [
+     "Can we have music class without instruments? Four claps are already a start.",
+     "I want to turn the beats into pictures so everyone can express them in their own way.",
+     "Will you help finish the lesson plan, starting at Music Hall and visiting Art Hall, Mirae Library and Teachers' Culture Hall?"
     ]
    }
   }
