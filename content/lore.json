@@ -15,7 +15,11 @@
   {"t": "황새 보러 왔다는 분들을 종종 만나요. 저도 처음엔 그게 신기했어요.", "en": "I often meet people who came just to see the storks. I was amazed at first too."},
   {"t": "임용 시험 공부하는 선배들 보면 저도 모르게 조용히 걷게 돼요.", "en": "When I pass seniors studying for the teacher exam, I find myself walking quietly."},
   {"t": "Teacher of Teachers라는 말, 처음엔 거창했는데 요즘은 좀 와닿아요.", "en": "'Teacher of Teachers' sounded grand at first. Lately it's starting to sink in."},
-  {"t": "청주 시내 나가려면 버스 시간표부터 확인하는 게 습관이 됐어요.", "en": "Checking the bus schedule before heading into Cheongju has become a habit."}
+  {"t": "청주 시내 나가려면 버스 시간표부터 확인하는 게 습관이 됐어요.", "en": "Checking the bus schedule before heading into Cheongju has become a habit."},
+  {"t": "방학 때 미호강 둑에서 황새를 봤다는 얘기가 돌면 다들 카메라를 챙겨요.", "en": "When word spreads that someone spotted a stork on the Mihogang bank, everyone grabs a camera."},
+  {"t": "오송역이 가까워서 KTX 타고 집에 가기 편해요. 주말 기차표는 일찍 잡아야 해요.", "en": "Osong Station is close, so going home by KTX is easy. Book weekend tickets early."},
+  {"t": "겨울 임용 시험이 끝나면 캠퍼스 공기가 한꺼번에 풀려요.", "en": "When the winter teacher exam ends, the whole campus seems to exhale at once."},
+  {"t": "교생 실습 나가면 아이들이 선생님이라고 불러요. 그 말 한마디에 일주일이 버텨져요.", "en": "On student teaching, kids call you teacher. That one word gets you through the week."}
  ],
  "near": [
   {"rx": "미래관|호연관", "t": "미래관은 2018년에 새로 열어서 의자가 아직 푹신해요.", "en": "Miraegwan library opened in 2018, so the chairs are still comfy."},
@@ -24,7 +28,19 @@
   {"rx": "종합교육연수원", "t": "연수원 쪽은 방학 때 더 붐벼요. 현직 선생님들이 공부하러 오시거든요.", "en": "The training institute gets busier in break. Working teachers come here to study."},
   {"rx": "부설고등학교|부설유치원", "t": "부설 학교가 캠퍼스 안에 있어서 실제 수업을 가까이서 볼 수 있어요.", "en": "The affiliated schools are right on campus, so we can watch real classes up close."},
   {"rx": "학생회관", "t": "학생회관에서 밥 먹고 나면 다들 잔디광장으로 흩어져요.", "en": "After lunch at the Student Center, everyone drifts off to the lawn plaza."},
-  {"rx": "체육관", "t": "체육 교육과 친구들은 체육관에서 거의 살아요. 지나가면 공 소리가 늘 나요.", "en": "My physical education friends practically live in the gym. You always hear balls bouncing."}
+  {"rx": "체육관", "t": "체육 교육과 친구들은 체육관에서 거의 살아요. 지나가면 공 소리가 늘 나요.", "en": "My physical education friends practically live in the gym. You always hear balls bouncing."},
+  {"rx": "제1학생식당|제2학생식당", "t": "학생식당 줄에서 다음 주 모의 수업 주제를 서로 묻곤 해요.", "en": "In the cafeteria line we quiz each other on next week's mock lesson topics."},
+  {"rx": "교양학관", "t": "교양학관 강의실은 1학년 때 거의 다 거쳐 가요. 다들 여기서 처음 만났어요.", "en": "Almost every freshman passes through the liberal arts building. That's where we all first met."},
+  {"rx": "음악관|연주홀", "t": "연주홀 앞을 지나면 피아노 소리가 들려요. 학교 노래 반주 연습일 때도 있어요.", "en": "Past the concert hall you hear piano. Sometimes it's someone practicing to accompany a school song."},
+  {"rx": "^미술관$", "t": "미술관 작품 중엔 교실 환경 꾸미기 아이디어로 쓰고 싶은 게 많아요.", "en": "Lots of works at the art building look like ideas I'd borrow for decorating a classroom."},
+  {"rx": "융합과학관|자연과학관|응용과학관", "t": "과학관 실험실에선 아이들에게 보여 줄 실험을 미리 해 보는 중이에요.", "en": "In the science labs we test-run experiments we'll show kids someday."},
+  {"rx": "인문과학관", "t": "인문과학관에선 교과서 한 단원을 어떻게 가르칠지 밤늦게까지 이야기해요.", "en": "In the humanities building we talk late into the night about how to teach a single textbook unit."},
+  {"rx": "기상관측소|지진관측소", "t": "관측소 장비가 하루 종일 기록을 쌓아요. 지구과학 수업 자료가 여기서 나와요.", "en": "The observatory gear logs data all day. Earth science class material starts here."},
+  {"rx": "^온실$", "t": "온실 안은 겨울에도 따뜻해요. 관찰 일지 쓰러 들어왔다가 한참 있어요.", "en": "The greenhouse stays warm even in winter. I come in to write an observation log and end up staying."},
+  {"rx": "잔디광장", "t": "잔디광장에 앉아 있으면 누군가 꼭 레크리에이션 진행 연습을 하고 있어요.", "en": "Sit on the main lawn and someone is always practicing how to lead a group game."},
+  {"rx": "전나무숲길", "t": "전나무숲길은 여름에도 서늘해요. 임용 공부하다 머리 식히러 와요.", "en": "The fir forest path stays cool even in summer. I come here to clear my head from exam prep."},
+  {"rx": "대운동장", "t": "대운동장에선 체육 수업 시범 연습이 한창이에요. 호루라기 소리가 쩌렁쩌렁해요.", "en": "On the main field people rehearse PE demonstrations. The whistles ring out loud."},
+  {"rx": "황새마트|복지관", "t": "황새마트에서 필기구 사는 사람이 유독 많아요. 지도안 쓰느라 펜이 금방 닳거든요.", "en": "Lots of people buy pens at the Stork Mart. Writing lesson plans wears them down fast."}
  ]
 ,
  "seasons": [
