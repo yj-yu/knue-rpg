@@ -215,3 +215,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["올갱이국", "River snail soup", "🍲", 1.13, 180], ["청주식 삼겹살 덮밥", "Cheongju pork belly bowl", "🥓", 1.15, 140]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료에 재료 설명이 거의 없어 1985년 개교 무렵 지은 강의동은 벽돌과 콘크리트 섞기로 두고, 위키백과의 2018년 신축 도서관(미래관)과 교수아파트, 생활관 설명만 따로 맞춤
+window.SCHOOL.facades = { mix: { brick: .5, ribbon: .35, stone: .15 }, names: [["미래관", "glass"], ["호연관", "brick"], ["대학본부|부설고등학교 본관", "stone"], ["교수아파트", "apt"], ["연수원 기숙사|관리동|다락관|청람관|사랑관|신뢰관|퇴계관|율곡관|인내관|사임당관|지혜관", "dorm"]], tint: { brick: "#ffffff" } };
