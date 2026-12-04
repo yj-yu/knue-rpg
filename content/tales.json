@@ -377,5 +377,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "밴드 동아리 모데라토", "d": "공연분과 대중음악 밴드. 축제 무대를 앞두고 셋리스트를 두고 한참 고민한다.", "en": {"n": "Moderato band club", "d": "A pop band from the performance division. Before the festival they argue long over the set list."}},
+  {"n": "축구 동아리 낭만가득축구회", "d": "이름 그대로 낭만으로 뛰는 축구 동아리. 경기 뒤엔 잔디밭에 둘러앉는다.", "en": {"n": "Nangman Gadeuk football club", "d": "A football club that plays for the romance of it, as the name says. After a match they sit together on the grass."}},
+  {"n": "흑백 사진 동아리 COMA", "d": "흑백으로 캠퍼스를 담는다. 색을 빼고 나면 빛과 그림자가 더 잘 보인다.", "en": {"n": "COMA black and white photography club", "d": "They shoot the campus in black and white. Without color, light and shadow stand out."}},
+  {"n": "보드게임 동아리 수담회", "d": "학술분과 보드게임 동아리. 처음 온 사람에게는 규칙 설명부터 천천히 해 준다.", "en": {"n": "Sudamhoe board game club", "d": "A board game club in the academic division. Newcomers get the rules explained slowly first."}},
+  {"n": "천문 동아리 별빛샘터", "d": "천문을 연구하는 학술 동아리. 맑은 밤엔 잔디광장에 망원경을 세운다.", "en": {"n": "Byeolbit Saemteo astronomy club", "d": "An academic club for astronomy. On clear nights they set up telescopes on the lawn."}},
+  null
  ]
 }

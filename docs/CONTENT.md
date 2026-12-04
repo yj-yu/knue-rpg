@@ -31,3 +31,4 @@
 - 실제 건물 이름은 [공식 캠퍼스 맵](https://www.knue.ac.kr/www/contents.do?key=446)과 `campus.json`을 대조했다.
 - 음악 이론, 실기와 합주는 [음악교육과 소개](https://www.knue.ac.kr/www/contents.do?key=768), 소묘, 판화와 디자인은 [미술교육과 소개](https://www.knue.ac.kr/www/contents.do?key=769)를 참고했다.
 - `arts-lesson`의 수업 준비, 발표, NPC와 그림 카드는 실제 행사나 수업이 아닌 창작 게임 콘텐츠다. 실제 사람이나 학생 정보를 사용하지 않았다. 모든 활동은 건물 바깥의 기존 탐험 시스템을 사용한다.
+- 동아리: 한국교원대학교 동아리 연합회 동아리 목록(2025학년도 2학기) https://www.knue.ac.kr/www/contents.do?key=571 (요리 칸은 목록에 없어 기본 천막)
