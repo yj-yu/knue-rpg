@@ -37,5 +37,22 @@
   {"id": "daedong", "months": [10], "icon": "🎉", "t": "동아리 대동제", "en": "Club festival", "hint": "학생회관에서 동아리 부스 둘러보기", "hintEn": "Check out the club booths at the Student Union", "rx": "^학생회관$", "xp": 70, "say": "10월 대동제는 동아리들이 다 꾸려요. 준비하느라 다들 목이 쉬었어요.", "sayEn": "The October festival is run entirely by clubs. Everyone's hoarse from getting ready."},
   {"id": "museum", "months": [11], "icon": "🏛️", "t": "교육박물관 문 연 달", "en": "Education Museum's opening month", "hint": "교육박물관 옛 교실 둘러보기", "hintEn": "Look around the old classroom at the Education Museum", "rx": "교육박물관", "xp": 50, "say": "교육박물관이 1987년 11월에 처음 열었대요. 옛 교과서가 꽤 재밌어요.", "sayEn": "The Education Museum first opened in November 1987. The old textbooks are a fun read."},
   {"id": "grad", "months": [2], "icon": "🎓", "t": "졸업과 새 학기 준비", "en": "Graduation and term prep", "hint": "대학본부에 들러 서류 챙기기", "hintEn": "Pick up your papers at the University Headquarters", "rx": "대학본부", "xp": 60, "say": "졸업하는 선배들 꽃다발 들고 사진 찍는 사이로 수강신청 걱정하는 후배가 지나가요.", "sayEn": "Between graduates posing with bouquets, younger students walk by fretting over course registration."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "오늘 쓴 지도안이 한 번에 통과한다.", "en": "Today's lesson plan gets approved on the first try."},
+   {"t": "느티나무길 그늘이 강의실 가는 길 내내 이어진다.", "en": "The zelkova shade lasts all the way to class."},
+   {"t": "황새마트 삼각김밥이 마지막 하나 남아 있다.", "en": "There's one last triangle gimbap at Hwangsae Mart."},
+   {"t": "청주 시내 가는 버스를 시간표대로 탄다.", "en": "You catch the bus into Cheongju right on schedule."},
+   {"t": "맑은 밤, 남쪽 숲 천문대 하늘에 별이 많다.", "en": "A clear night. Plenty of stars above the observatory in the south woods."},
+   {"t": "청람대로를 끝까지 걸어도 오늘은 숨이 안 찬다.", "en": "You walk the whole of Cheongnam-daero today without getting winded."}
+  ],
+  "items": [
+   {"i": "🕯️", "n": "촛불 모양 지우개", "en": {"n": "Candle-shaped eraser"}},
+   {"i": "🎨", "n": "쪽빛 색연필", "en": {"n": "Indigo colored pencil"}},
+   {"i": "🚲", "n": "자전거 방울", "en": {"n": "Bicycle bell"}},
+   {"i": "🖊️", "n": "채점용 빨간 펜", "en": {"n": "A red grading pen"}},
+   {"i": "🔭", "n": "별자리 판", "en": {"n": "Star wheel"}}
+  ]
+ }
 }

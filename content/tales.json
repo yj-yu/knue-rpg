@@ -197,28 +197,30 @@
   }
  ],
  "finds": [
-  {"id": "candle", "icon": "🕯️", "n": "청라미 촛불 모자", "d": "학교 마스코트 청라미가 쓰는 촛불 모자. 개교 40주년에 태어났다.", "at": {"near": "^학생회관$"}, "en": {"n": "Cheongrami candle hat", "d": "The candle hat worn by Cheongrami, the mascot born for the 40th anniversary."}},
-  {"id": "horns", "icon": "🔤", "n": "ㄱ, ㅇ 모양 뿔", "d": "청라미 머리의 ㄱ과 ㅇ 뿔을 본뜬 열쇠고리. 교원이라는 말의 첫소리와 같다.", "at": {"near": "^대학본부$"}, "en": {"n": "ㄱ and ㅇ horns", "d": "A keychain shaped like Cheongrami's horns, the first sounds of the word for teacher."}},
-  {"id": "indigo", "icon": "🫐", "n": "쪽빛 물감", "d": "청출어람의 그 쪽빛. 쪽보다 더 푸르게 칠해 보자.", "at": {"area": "^청람원$"}, "en": {"n": "Indigo dye", "d": "The indigo from the old saying. Try painting bluer than the plant itself."}},
-  {"id": "textbook", "icon": "📕", "n": "옛 교과서 한 권", "d": "교육박물관 유리장 속 교과서와 똑같이 생긴 책. 부모님 시절 이야기가 들린다.", "at": {"near": "^교육박물관$"}, "en": {"n": "Old textbook", "d": "Looks just like the textbooks in the museum case. You can almost hear your parents' school stories."}},
-  {"id": "lessonplan", "icon": "📝", "n": "세 번 고친 지도안", "d": "실습 전날 밤 빨간 펜으로 세 번 고친 수업 지도안.", "at": {"near": "^부설고등학교 본관$"}, "en": {"n": "Thrice-revised lesson plan", "d": "A lesson plan marked up in red pen three times the night before practice teaching."}},
-  {"id": "storkfeather", "icon": "🪶", "n": "황새 깃털", "d": "흰 몸에 검은 날개깃. 날개 편 모습을 떠올리면 깃털 하나도 크다.", "at": {"near": "^황새생태연구원$"}, "en": {"n": "Stork feather", "d": "White body, black flight feathers. Picture the open wings and even one feather feels big."}},
-  {"id": "storksnack", "icon": "🍙", "n": "황새마트 삼각김밥", "d": "밤 공부 전 황새마트에서 산 삼각김밥.", "at": {"poi": "^황새마트$"}, "en": {"n": "Stork Mart rice ball", "d": "A rice ball from Stork Mart before a late night of studying."}},
-  {"id": "dormkey", "icon": "🔑", "n": "사랑관 방 열쇠", "d": "신입생 두 해를 함께하는 기숙사 열쇠. 비용은 나라가 냈다.", "at": {"near": "^사랑관$"}, "en": {"n": "Sarang Hall key", "d": "The dorm key for your two freshman years. The state paid the rent."}},
-  {"id": "zelkova", "icon": "🍃", "n": "느티나무 잎", "d": "청람대로와 만나는 느티나무길에서 떨어진 잎. 여름 그늘을 책임진다.", "at": {"near": "^대학원관$"}, "en": {"n": "Zelkova leaf", "d": "A leaf from the Zelkova Road that meets Cheongnam-daero. Keeper of summer shade."}},
-  {"id": "festival", "icon": "🎶", "n": "청람축전 공연표", "d": "잔디광장 무대 앞자리 표. 공연 소리는 기숙사까지 공짜로 간다.", "at": {"area": "^잔디광장$"}, "en": {"n": "Cheongnam Festival ticket", "d": "A front row ticket for the lawn stage. The music reaches the dorms for free."}},
-  {"id": "badge", "icon": "📛", "n": "Teacher of Teachers 배지", "d": "방학 연수 온 선생님 가방에서 떨어진 듯한 배지.", "at": {"near": "^종합교육연수원 교원연수관$"}, "en": {"n": "Teacher of Teachers pin", "d": "A pin that seems to have fallen from a visiting teacher's bag during break."}},
+  {"id": "candle", "icon": "🕯️", "n": "청라미 촛불 모자", "d": "학교 마스코트 청라미가 쓰는 촛불 모자. 개교 40주년에 태어났다.", "h": "밥 먹고 다들 잔디로 흩어지는 건물", "at": {"near": "^학생회관$"}, "en": {"n": "Cheongrami candle hat", "d": "The candle hat worn by Cheongrami, the mascot born for the 40th anniversary.", "h": "The building everyone leaves for the lawn after lunch"}},
+  {"id": "horns", "icon": "🔤", "n": "ㄱ, ㅇ 모양 뿔", "d": "청라미 머리의 ㄱ과 ㅇ 뿔을 본뜬 열쇠고리. 교원이라는 말의 첫소리와 같다.", "h": "학교 살림을 맡아 보는 본부", "at": {"near": "^대학본부$"}, "en": {"n": "ㄱ and ㅇ horns", "d": "A keychain shaped like Cheongrami's horns, the first sounds of the word for teacher.", "h": "The headquarters that runs the school"}},
+  {"id": "indigo", "icon": "🫐", "n": "쪽빛 물감", "d": "청출어람의 그 쪽빛. 쪽보다 더 푸르게 칠해 보자.", "h": "쪽빛을 이름에 담은 정원", "at": {"area": "^청람원$"}, "en": {"n": "Indigo dye", "d": "The indigo from the old saying. Try painting bluer than the plant itself.", "h": "The garden with indigo blue in its name"}},
+  {"id": "textbook", "icon": "📕", "n": "옛 교과서 한 권", "d": "교육박물관 유리장 속 교과서와 똑같이 생긴 책. 부모님 시절 이야기가 들린다.", "h": "옛 교실 책상이 남아 있는 전시관", "at": {"near": "^교육박물관$"}, "en": {"n": "Old textbook", "d": "Looks just like the textbooks in the museum case. You can almost hear your parents' school stories.", "h": "The exhibit hall that keeps old classroom desks"}},
+  {"id": "lessonplan", "icon": "📝", "n": "세 번 고친 지도안", "d": "실습 전날 밤 빨간 펜으로 세 번 고친 수업 지도안.", "h": "캠퍼스 안에 있는 진짜 고등학교", "at": {"near": "^부설고등학교 본관$"}, "en": {"n": "Thrice-revised lesson plan", "d": "A lesson plan marked up in red pen three times the night before practice teaching.", "h": "The real high school inside campus"}},
+  {"id": "storkfeather", "icon": "🪶", "n": "황새 깃털", "d": "흰 몸에 검은 날개깃. 날개 편 모습을 떠올리면 깃털 하나도 크다.", "h": "흰 새를 다시 늘리는 남쪽 연구소", "at": {"near": "^황새생태연구원$"}, "en": {"n": "Stork feather", "d": "White body, black flight feathers. Picture the open wings and even one feather feels big.", "h": "The southern institute bringing a white bird back"}},
+  {"id": "storksnack", "icon": "🍙", "n": "황새마트 삼각김밥", "d": "밤 공부 전 황새마트에서 산 삼각김밥.", "h": "새 이름을 간판에 단 매점", "at": {"poi": "^황새마트$"}, "en": {"n": "Stork Mart rice ball", "d": "A rice ball from Stork Mart before a late night of studying.", "h": "The shop with a bird's name on its sign"}},
+  {"id": "dormkey", "icon": "🔑", "n": "사랑관 방 열쇠", "d": "신입생 두 해를 함께하는 기숙사 열쇠. 비용은 나라가 냈다.", "h": "교훈 첫 낱말을 문패로 단 생활관", "at": {"near": "^사랑관$"}, "en": {"n": "Sarang Hall key", "d": "The dorm key for your two freshman years. The state paid the rent.", "h": "The dorm named for the motto's first word"}},
+  {"id": "zelkova", "icon": "🍃", "n": "느티나무 잎", "d": "청람대로와 만나는 느티나무길에서 떨어진 잎. 여름 그늘을 책임진다.", "h": "그늘 긴 나무길 옆 대학원 건물", "at": {"near": "^대학원관$"}, "en": {"n": "Zelkova leaf", "d": "A leaf from the Zelkova Road that meets Cheongnam-daero. Keeper of summer shade.", "h": "The grad building beside the long shady tree road"}},
+  {"id": "festival", "icon": "🎶", "n": "청람축전 공연표", "d": "잔디광장 무대 앞자리 표. 공연 소리는 기숙사까지 공짜로 간다.", "h": "축전 무대가 서는 넓은 풀밭", "at": {"area": "^잔디광장$"}, "en": {"n": "Cheongnam Festival ticket", "d": "A front row ticket for the lawn stage. The music reaches the dorms for free.", "h": "The wide lawn where the festival stage goes up"}},
+  {"id": "badge", "icon": "📛", "n": "Teacher of Teachers 배지", "d": "방학 연수 온 선생님 가방에서 떨어진 듯한 배지.", "h": "방학마다 선생님들이 모이는 연수관", "at": {"near": "^종합교육연수원 교원연수관$"}, "en": {"n": "Teacher of Teachers pin", "d": "A pin that seems to have fallen from a visiting teacher's bag during break.", "h": "The training hall that fills with teachers each break"}},
   {
    "id": "rhythm-cards",
    "icon": "🃏",
    "n": "네 박자 그림 카드",
    "d": "창작 수업에서 만든 네 칸의 리듬 그림. 소리뿐 아니라 모양으로도 박자를 전한다.",
+   "h": "예술 수업 길이 끝나는 문화관",
    "at": {
     "near": "^교원문화관$"
    },
    "en": {
     "n": "Four-beat picture cards",
-    "d": "Four rhythm pictures made for the fictional lesson. They communicate beats through shapes as well as sound."
+    "d": "Four rhythm pictures made for the fictional lesson. They communicate beats through shapes as well as sound.",
+    "h": "The culture hall where the art lesson trail ends"
    }
   }
  ],
@@ -239,6 +241,10 @@
     "4학년 되니까 인내관이라는 이름이 왜 그렇게 와닿는지 몰라. 임용 공부 하다 보면 알게 될 거야.",
     "아까 방 열쇠 하나 떨어진 거 봤어. 새내기 거일 테니 보이면 챙겨 줘."
    ],
+   "after": [
+    "생활관 마을 한 바퀴 다 돌았구나. 이제 길 잃을 일은 없겠다.",
+    "4학년 되면 인내관 앞을 지날 때 괜히 고개가 숙여질 거야. 그때 내 말 떠오르면 웃어 줘."
+   ],
    "en": {
     "n": "Sarang Hall senior",
     "role": "A senior who looks after dorm mates like family",
@@ -247,6 +253,10 @@
      "Love, trust, patience. The three words of the school motto are right there on the dorm signs.",
      "As a senior, the name Patience Hall hits home. You'll see once you start studying for the teacher exam.",
      "I saw a room key on the ground. Probably a freshman's. Pick it up if you see it."
+    ],
+    "after": [
+     "You've made a full lap of the dorm village. You won't get lost again.",
+     "By senior year you'll find yourself bowing a little as you pass Patience Hall. Smile when you remember I said so."
     ]
    }
   },
@@ -265,6 +275,9 @@
     "캠퍼스 안에 고등학교가 있어서 진짜 수업을 바로 옆에서 볼 수 있어요. 그래서 더 떨려요.",
     "청람이 청출어람에서 왔대요. 언젠가 제 선생님보다 더 푸르게 되고 싶은데, 일단 내일부터 잘 넘기고요."
    ],
+   "after": [
+    "미래관까지 오셨네요. 이름처럼 저도 내일 실습만 넘기면 미래가 좀 보일 것 같아요."
+   ],
    "en": {
     "n": "Student teacher before practicum",
     "role": "A junior about to teach a first practice lesson at the lab high school",
@@ -272,6 +285,9 @@
      "My practice lesson is tomorrow. I've already rewritten my lesson plan three times.",
      "There's a high school right on campus, so you can watch real classes next door. That makes it scarier.",
      "Cheongnam comes from the saying that blue dye grows bluer than the plant it came from. I hope to outgrow my teachers someday, but first I'll get through tomorrow."
+    ],
+    "after": [
+     "You made it to Mirae Hall. Like its name says, once I get through tomorrow's teaching practice I might see a bit of my future."
     ]
    }
   },
@@ -290,6 +306,10 @@
     "1990년대부터 우리 땅에서 사라진 황새를 다시 늘리는 연구를 해 왔대요.",
     "학생들이 밤 공부 전에 여기서 삼각김밥 하나씩 사 가더라고요. 하나 들고 남쪽 연구원까지 걸어 봐요."
    ],
+   "after": [
+    "연구원까지 다녀왔어요? 날개 편 황새를 보면 생각보다 커서 다들 놀라요.",
+    "해 질 무렵엔 서쪽 미호강 둑길도 좋아요. 황새 얘기 하면서 걷기 딱이에요."
+   ],
    "en": {
     "n": "Neighbor by Stork Mart",
     "role": "A local who walks a lap of campus every evening",
@@ -297,6 +317,10 @@
      "A shop called Stork Mart, funny right? This school has studied storks for a long time.",
      "Since the 1990s they've worked to bring back storks that vanished from Korea.",
      "Students grab a triangle kimbap here before studying at night. Take one and walk south to the research institute."
+    ],
+    "after": [
+     "Back from the institute? Everyone's surprised how big a stork looks with its wings spread.",
+     "At sunset the Mihogang embankment to the west is lovely too. Perfect for a walk and a stork chat."
     ]
    }
   },
@@ -342,6 +366,10 @@
     "1985년 첫 신입생이 520명이었다던데, 그중 몇은 지금 저처럼 연수 받으러 오지 않을까요.",
     "아참, 가방에서 배지 하나가 떨어졌나 봐요. 주우면 기념으로 가지세요."
    ],
+   "after": [
+    "한 바퀴 돌고 오니 학생 때 생각이 나네요. 1985년 첫 신입생들도 이 길을 걸었겠지요.",
+    "다음 방학 연수 때 또 봬요. 그땐 제가 길 안내해 드릴게요."
+   ],
    "en": {
     "n": "Teacher on vacation training",
     "role": "An elementary school teacher who comes for training every break",
@@ -350,6 +378,10 @@
      "Since 2006 the school's slogan has been Teacher of Teachers.",
      "The first freshman class in 1985 had 520 students. I bet some of them come here for training like me now.",
      "Oh, a badge must have fallen out of my bag. If you find it, keep it as a souvenir."
+    ],
+    "after": [
+     "Walking that loop takes me back to my student days. The first freshmen of 1985 must have walked it too.",
+     "See you at the next break's training. I'll be the one giving directions then."
     ]
    }
   },
@@ -367,6 +399,10 @@
     "그 박자를 그림으로 바꿔서 누구나 자기 방식으로 표현하도록 해 보고 싶어요.",
     "음악관에서 출발해서 미술관과 미래도서관을 거쳐 교원문화관까지, 같이 수업안을 완성해 볼래요?"
    ],
+   "after": [
+    "교원문화관까지 같이 와 줘서 고마워요. 손뼉 네 번이 그림 네 칸이 됐네요.",
+    "다음엔 이 수업안을 친구들 앞에서 한번 해 봐요. 처음 떨리는 건 다 똑같아요."
+   ],
    "en": {
     "n": "Arts lesson planner",
     "role": "A fictional student teacher planning a lesson that connects music and visual art",
@@ -374,6 +410,10 @@
      "Can we have music class without instruments? Four claps are already a start.",
      "I want to turn the beats into pictures so everyone can express them in their own way.",
      "Will you help finish the lesson plan, starting at Music Hall and visiting Art Hall, Mirae Library and Teachers' Culture Hall?"
+    ],
+    "after": [
+     "Thanks for coming all the way to the culture hall with me. Four claps became four panels of drawing.",
+     "Next time, try this lesson in front of friends. Everyone's nervous the first time."
     ]
    }
   }
