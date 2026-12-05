@@ -194,6 +194,81 @@
     "n": "A One-of-a-Kind Arts Lesson",
     "intro": "Fictional quest: help a student teacher prepare an arts activity. Connect music and visual art to create a lesson everyone can join."
    }
+  },
+  {
+   "id": "classroomTimeCapsule",
+   "icon": "📚",
+   "n": "시간을 건너온 수업",
+   "intro": "교원대 교육박물관의 1990년대 교육 특별전에서 영감을 받은 창작 퀘스트. 가상의 전시 준비생과 함께 교실, 도서관, 학교 밖에서도 이어지는 배움의 단서를 모아 보자. 실제 전시품을 만지거나 건물에 들어갈 필요는 없다.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^교육박물관$"
+     },
+     "n": "교육박물관",
+     "t": "가상의 전시 카드에는 1990년대 교실에서 쓰던 학습 도구를 살펴보라는 안내가 적혀 있다. 박물관은 실제로 교육의 변천을 전시한다. 오늘의 과제는 옛 도구를 새것으로 바꾸는 게 아니라 그 쓰임을 이해하는 것!",
+     "en": {
+      "n": "Education Museum",
+      "t": "A fictional exhibit card invites you to consider learning tools from a 1990s classroom. The museum really explores changes in education. Today's assignment is to understand the old tools, not replace them!"
+     }
+    },
+    {
+     "at": {
+      "near": "^교육연구관$"
+     },
+     "n": "교육연구관",
+     "t": "창작 수업안의 두 번째 단서. 같은 이야기를 읽고 서로 다른 질문을 적어 보자. 질문이 세 개였는데 어느새 조별 회의 안건이 열 개다.",
+     "en": {
+      "n": "Education Research Hall",
+      "t": "The second clue is a fictional lesson plan. Read the same story and write different questions. Three questions somehow became ten meeting agenda items."
+     }
+    },
+    {
+     "at": {
+      "near": "^도서관\\(미래관\\)$"
+     },
+     "n": "도서관(미래관)",
+     "t": "마지막 카드는 학교 밖에서도 배울 수 있는 방법을 제안한다. 책 읽기, 동네 관찰, 서로 설명하기를 연결하면 작은 배움 지도가 완성된다.",
+     "en": {
+      "n": "Mirae Library",
+      "t": "The final card suggests ways to learn beyond school. Connect reading, observing the neighborhood and explaining ideas to one another to complete a little learning map."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "세 단서를 모아 만든 배움 지도의 취지에 가장 잘 맞는 것은?",
+    "o": [
+     "교실 밖에서도 질문하고 서로 배울 수 있다",
+     "모든 질문에는 반드시 같은 답만 있어야 한다",
+     "오래된 학습 자료는 모두 버려야 한다"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which idea best fits the learning map built from the three clues?",
+     "o": [
+      "We can ask questions and learn from each other beyond the classroom",
+      "Every question must have exactly the same answer",
+      "All old learning materials should be thrown away"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Lesson Across Time",
+    "intro": "A fictional quest inspired by KNUE Education Museum's special exhibition on education in the 1990s. Join an imaginary exhibit planner and gather clues about learning in classrooms, libraries and beyond school. No real exhibits need to be touched or buildings entered."
+   },
+   "sources": [
+    {
+     "url": "https://www.knue.ac.kr/pr/selectBbsNttView.do?bbsNo=250&key=1415&nttNo=85493",
+     "ko": "한국교원대학교 공식 홍보관, 교육박물관 1990년대 교육 특별전",
+     "en": "KNUE official news, Education Museum special exhibition on education in the 1990s"
+    },
+    {
+     "url": "https://www.much.go.kr/cooperation/net/knue.do",
+     "ko": "대한민국역사박물관 협력망, 교육박물관 소개",
+     "en": "National Museum of Korean Contemporary History network, Education Museum overview"
+    }
+   ]
   }
  ],
  "finds": [
@@ -221,6 +296,21 @@
     "n": "Four-beat picture cards",
     "d": "Four rhythm pictures made for the fictional lesson. They communicate beats through shapes as well as sound.",
     "h": "The culture hall where the art lesson trail ends"
+   }
+  },
+  {
+   "id": "learning-map-card",
+   "icon": "🗺️",
+   "n": "배움 지도 카드",
+   "d": "가상 전시의 마지막 카드. 교실 밖의 배움까지 한 장에 그렸다.",
+   "h": "미래관 도서관 바깥",
+   "at": {
+    "near": "^도서관\\(미래관\\)$"
+   },
+   "en": {
+    "n": "Learning map card",
+    "d": "The fictional exhibit's final card maps learning beyond the classroom.",
+    "h": "Outside Mirae Library"
    }
   }
  ],
@@ -414,6 +504,39 @@
     "after": [
      "Thanks for coming all the way to the culture hall with me. Four claps became four panels of drawing.",
      "Next time, try this lesson in front of friends. Everyone's nervous the first time."
+    ]
+   }
+  },
+  {
+   "id": "time-capsule-guide",
+   "icon": "📓",
+   "n": "시간여행 수업 준비생",
+   "role": "교육의 변화를 주제로 가상 전시를 준비하는 예비 교사",
+   "at": {
+    "near": "^교육박물관$"
+   },
+   "trail": "classroomTimeCapsule",
+   "find": "learning-map-card",
+   "lines": [
+    "박물관에서 옛 교실을 보고 왔어요. 미래 수업을 준비하는데 과거가 힌트가 되네요.",
+    "세 장소에서 단서를 모아 작은 배움 지도를 완성해 볼까요?",
+    "전시 준비물은 공책 한 권이면 충분해요. 조별 회의는 이미 충분하고요."
+   ],
+   "after": [
+    "완성했네요! 학교 밖에서도 배울 수 있다는 걸 지도에 잘 담았어요.",
+    "다음 수업에서는 제가 질문하고 여러분이 설명해 주세요."
+   ],
+   "en": {
+    "n": "Time-travel lesson planner",
+    "role": "A fictional student teacher planning an exhibit about changes in education",
+    "lines": [
+     "I saw an old classroom at the museum. The past is giving me clues for a future lesson.",
+     "Shall we gather clues at three places and complete a little learning map?",
+     "One notebook is enough for the exhibit. We've already had enough group meetings."
+    ],
+    "after": [
+     "It's complete! Your map shows how learning can happen beyond school.",
+     "Next lesson I'll ask the questions, and you can explain the answers."
     ]
    }
   }
