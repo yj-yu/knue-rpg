@@ -311,6 +311,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "storklesson",
+   "icon": "🪶",
+   "n": "황새 생태수업 연구팀",
+   "d": "황새 생태교육에서 영감을 얻은 창작 역할. 예비 교사로서 모의 관찰 수업을 준비한다.",
+   "color": "#377b68",
+   "xp": 180,
+   "en": {
+    "n": "Stork Ecology Lesson Team",
+    "d": "A fictional role inspired by stork ecology education. Prepare a model observation lesson as a student teacher."
+   },
+   "steps": [
+    {
+     "b": "도서관(미래관)",
+     "t": "미래관에서 관찰 수업 설계하기(E)",
+     "say": "팀원이 묻는다. '새 이름을 맞히는 것과 새가 왜 그곳에 사는지 알아내는 것 중 어느 쪽이 더 재미있을까?' 관찰 질문을 세 개 적는다.",
+     "en": {
+      "t": "Plan an observation lesson at Mirae Library (E)",
+      "say": "A teammate asks, 'Is it more fun to name a bird or discover why it lives there?' You write three observation questions."
+     }
+    },
+    {
+     "b": "자연과학관",
+     "t": "자연과학관에서 모의 부리 실험 준비(E)",
+     "say": "집게와 숟가락으로 종이 먹이를 옮겨 보는 수업안을 만든다. 살아 있는 새에게 먹이를 주는 활동은 하지 않기로 한다.",
+     "en": {
+      "t": "Prepare a model beak experiment at Natural Sciences (E)",
+      "say": "You plan a classroom activity moving paper food with tongs and spoons. The team agrees not to feed live birds."
+     }
+    },
+    {
+     "b": "황새생태연구원",
+     "t": "황새생태연구원 앞에서 서식지 관찰 계획 검토(E)",
+     "say": "가상의 연구 안내원이 말한다. '멀리서 조용히 관찰하고 서식지를 지켜 주세요.' 실제 황새 위치 대신 수업용 가상 이동 경로를 쓰기로 한다.",
+     "en": {
+      "t": "Review the habitat observation plan outside the Stork Institute (E)",
+      "say": "A fictional research guide says, 'Observe quietly from a distance and protect the habitat.' You choose simulated migration paths rather than real bird locations."
+     }
+    },
+    {
+     "b": "교육박물관",
+     "t": "교육박물관에서 옛 수업과 비교하기(E)",
+     "say": "팀은 관찰 일지와 그림 카드를 비교한다. 답을 먼저 알려 주는 대신 학생들이 질문을 고를 수 있게 수업안을 고친다.",
+     "en": {
+      "t": "Compare past teaching methods at the Education Museum (E)",
+      "say": "The team compares observation journals and picture cards. You revise the plan so learners choose their questions instead of being given answers first."
+     }
+    },
+    {
+     "b": "종합교육관",
+     "t": "종합교육관에서 모의 생태 수업 발표(E)",
+     "say": "마지막 발표에서 한 팀원이 종이 황새를 들고 묻는다. '이 새가 돌아오려면 우리가 지켜야 할 곳은 어디일까요?' 모의 수업 준비 완료!",
+     "en": {
+      "t": "Present your model ecology lesson at General Education (E)",
+      "say": "At the final presentation, a teammate holds a paper stork and asks, 'What places must we protect for this bird to return?' The model lesson is ready!"
+     }
+    }
+   ]
   }
  ]
 }

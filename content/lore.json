@@ -40,7 +40,10 @@
   {"rx": "잔디광장", "t": "잔디광장에 앉아 있으면 누군가 꼭 레크리에이션 진행 연습을 하고 있어요.", "en": "Sit on the main lawn and someone is always practicing how to lead a group game."},
   {"rx": "전나무숲길", "t": "전나무숲길은 여름에도 서늘해요. 임용 공부하다 머리 식히러 와요.", "en": "The fir forest path stays cool even in summer. I come here to clear my head from exam prep."},
   {"rx": "대운동장", "t": "대운동장에선 체육 수업 시범 연습이 한창이에요. 호루라기 소리가 쩌렁쩌렁해요.", "en": "On the main field people rehearse PE demonstrations. The whistles ring out loud."},
-  {"rx": "황새마트|복지관", "t": "황새마트에서 필기구 사는 사람이 유독 많아요. 지도안 쓰느라 펜이 금방 닳거든요.", "en": "Lots of people buy pens at the Stork Mart. Writing lesson plans wears them down fast."}
+  {"rx": "황새마트|복지관", "t": "황새마트에서 필기구 사는 사람이 유독 많아요. 지도안 쓰느라 펜이 금방 닳거든요.", "en": "Lots of people buy pens at the Stork Mart. Writing lesson plans wears them down fast."},
+  {"rx":"^자연과학관$","t":"종이 먹이를 집게로 집는 모의 수업을 준비 중이에요. 부리 모양에 따라 난이도가 달라지더라고요.","en":"I'm planning a model lesson with tongs and paper food. Different beak shapes make the task surprisingly different."},
+  {"rx":"^황새생태연구원$","t":"생태 수업은 멀리서 조용히 관찰하는 것부터 시작하면 좋겠어요. 새가 놀라지 않는 게 먼저니까요.","en":"An ecology lesson should start with quiet observation from a distance. Not disturbing the birds comes first."},
+  {"rx":"^종합교육관$","t":"모의 수업 발표 자료를 세 번 줄였어요. 질문할 시간이 남아야 수업이니까요.","en":"I've cut my model lesson slides three times. A lesson needs time for questions."}
  ]
 ,
  "seasons": [
